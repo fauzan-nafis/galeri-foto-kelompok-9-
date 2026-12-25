@@ -1,6 +1,6 @@
 # galeri\_foto\_kelompok\_9
 
-Aplikasi mobile Galeri Foto berbasis Flutter untuk Studi Kasus 1 mata kuliah Pemrograman Berorientasi Objek (PBO · DTI3019), Universitas Harkat Negeri. Aplikasi mendukung operasi CRUD foto secara \*realtime\* menggunakan Supabase (Minggu 2) dan penyimpanan lokal SQLite (Minggu 3).
+Aplikasi mobile Galeri Foto berbasis Flutter untuk Studi Kasus 1 mata kuliah Pemrograman Berorientasi Objek (PBO), Universitas Harkat Negeri. Aplikasi mendukung operasi CRUD foto secara \*realtime\* menggunakan Supabase (Minggu 2) dan penyimpanan lokal SQLite (Minggu 3).
 
 
 
